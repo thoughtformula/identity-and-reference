@@ -1,0 +1,27 @@
+test_address_history_and_unbind (test_registry.RegistryTests.test_address_history_and_unbind) ... ok
+test_assertion_evidence_required (test_registry.RegistryTests.test_assertion_evidence_required) ... ok
+test_canonical (test_registry.RegistryTests.test_canonical) ... ok
+test_concurrent_writers_one_wins (test_registry.RegistryTests.test_concurrent_writers_one_wins) ... ok
+test_conflicting_identity_assertions_preserved (test_registry.RegistryTests.test_conflicting_identity_assertions_preserved) ... ok
+test_cross_identity_revision_refused (test_registry.RegistryTests.test_cross_identity_revision_refused) ... ok
+test_detached_state_and_frozen_record (test_registry.RegistryTests.test_detached_state_and_frozen_record) ... ok
+test_duplicate_registration (test_registry.RegistryTests.test_duplicate_registration) ... ok
+test_equal_content_distinct_identity (test_registry.RegistryTests.test_equal_content_distinct_identity) ... ok
+test_failed_binding_no_history (test_registry.RegistryTests.test_failed_binding_no_history) ... ok
+test_identity_components (test_registry.RegistryTests.test_identity_components) ... ok
+test_invalid_state_no_mutation (test_registry.RegistryTests.test_invalid_state_no_mutation) ... ok
+test_pinned_and_floating_addresses (test_registry.RegistryTests.test_pinned_and_floating_addresses) ... ok
+test_rcf_external_declaration_not_authority (test_registry.RegistryTests.test_rcf_external_declaration_not_authority) ... ok
+test_rename_continuity (test_registry.RegistryTests.test_rename_continuity) ... ok
+test_stale_revision (test_registry.RegistryTests.test_stale_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.004s
+
+OK
+copy: content-only baseline conflates distinct entities; scoped identities distinguish them
+rename: content-only baseline changes identity; scoped identity persists
+relocation: path-only baseline changes referent; pinned reference remains resolvable
+disagreement: boolean merge baseline loses contradiction; assertions remain separate
+concurrency: last-write-wins baseline may overwrite; stale revision rejected
+RCF declaration (unverified, not authenticated): {'id': 'model-a', 'type': 'entity'}
